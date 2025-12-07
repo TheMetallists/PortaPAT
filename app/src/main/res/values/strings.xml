@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Porta PAT</string>
+    <string name="stv_explanation">Welcome to PortaPAT: we know where you hide your printouts!\n\nIf Android refuses to release the port after you restart the app,\nyou can restart it again or try changing the port - one way - is to\nuse that button below.\n\nIf you have working WebView - you can open the PAT interface \ninside this app. If it is broken in your firmware - you can use any\nmodern browser, like Firefox to open it instead.</string>
+    <string name="sbtnStartStop_start">START</string>
+    <string name="stbRandomPort">Random port each start: ON</string>
+    <string name="stbRandomPortOff">Random port each start: OFF</string>
+    <string name="sbtnStartOutside">Open in the default browser</string>
+    <string name="sbtnOpenInside">Open in a WebView</string>
+    <string name="sbtnEditConfig">Edit config / About</string>
+    <string name="warnCfgApprunning">PortaPAT is running - stop the service to edit config.</string>
+
+
+    <string name="sBwmReload">Reload</string>
+    <string name="sBwmHome">Home</string>
+    <string name="sBwmNotRunning">The PortaPAT is not running - start it first. Use a normal (external) browser if you don\'t want to.</string>
+    <string name="sBceLoad">Load for editing</string>
+    <string name="sBceSave">Save to drive</string>
+    <string name="sBceDefaultText">Use the three-dot menu to \n- Load config from FS to editor field \n- Save config from editor field to FS\n\nAbout:\nThe Metallists (c) 2025\nHuge thanks to the original PAT authors,\nincluding LA5NTA.</string>
+    <string name="stWaitingCode">=WAITING FOR CODE TO BECOME ALIVE=</string>
+    <string name="stStandingBy">Standing by…</string>
+    <string name="stRunning">Portapat is running!</string>
+    <string name="stStopped">Portapat is stopped.</string>
+</resources>

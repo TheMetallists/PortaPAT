@@ -1,0 +1,5 @@
+This is a port of the cli+web gui Winlink client to Android.
+It allows amateur radio operators to send and receive e-mails using
+various external modems, like ARDOP, AX.25, VARA and an appropriate radio.
+
+<b>Notice: Serial devices, such as PACTOR modem will not work unless you do some ROOT magic in your /dev directory</b>

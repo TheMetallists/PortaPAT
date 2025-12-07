@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="192"
+   height="192"
+   viewBox="0 0 50.799999 50.800001"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="porta2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     units="px"
+     width="1024px"
+     inkscape:zoom="2.5620932"
+     inkscape:cx="72.792044"
+     inkscape:cy="116.70145"
+     inkscape:window-width="1680"
+     inkscape:window-height="992"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1099"
+       style="fill:#ffffff">
+      <path
+         id="path1012"
+         style="fill:#ffffff;stroke-width:0.052274"
+         d="m 25.414204,1.8065481 a 13.591265,10.573964 0 0 0 -13.591236,10.5739799 13.591265,10.573964 0 0 0 0.0058,0.119142 H 38.99978 A 13.591265,10.573964 0 0 0 39.00558,12.380528 13.591265,10.573964 0 0 0 25.41424,1.8065481 Z" />
+      <path
+         id="rect974"
+         style="fill:#ffffff;stroke-width:0.999999"
+         d="M 44.228516 55.621094 L 44.228516 190.67773 L 147.18164 190.67773 L 147.18164 55.621094 L 44.228516 55.621094 z M 93.828125 66.646484 L 137.24023 121.64844 L 99.740234 121.64844 L 136.60352 168.34766 L 52.726562 168.34766 L 87.078125 121.64844 L 53.367188 121.64844 L 93.828125 66.646484 z "
+         transform="scale(0.26458333)" />
+    </g>
+  </g>
+</svg>

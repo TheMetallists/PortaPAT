@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1024dp"
+    android:height="1024dp"
+    android:viewportWidth="270.93"
+    android:viewportHeight="270.93">
+  <path
+      android:pathData="M0.09,-0.13h270.86v271.24h-270.86z"
+      android:strokeWidth="0.264583"
+      android:fillColor="#999999"/>
+  <path
+      android:pathData="m136.79,63.59a56.69,48.14 0,0 0,-56.69 48.14,56.69 48.14,0 0,0 0.02,0.54H193.45a56.69,48.14 0,0 0,0.02 -0.54,56.69 48.14,0 0,0 -56.69,-48.14z"
+      android:strokeWidth="0.227798"
+      android:fillColor="#ffffff"/>
+  <path
+      android:pathData="m136.87,76.84a51.22,40.02 0,0 0,-51.22 40.02,51.22 40.02,0 0,0 0.02,0.45H188.07a51.22,40.02 0,0 0,0.02 -0.45,51.22 40.02,0 0,0 -51.22,-40.02z"
+      android:strokeWidth="0.197418"
+      android:fillColor="#0000ff"/>
+  <path
+      android:pathData="M80.12,112.27h113.63v154.74h-113.63z"
+      android:strokeWidth="0.225073"
+      android:fillColor="#0000ff"/>
+  <path
+      android:pathData="M93.32,99.49h87.06v162.73h-87.06z"
+      android:strokeWidth="0.220838"
+      android:fillColor="#000080"/>
+  <path
+      android:pathData="M103.13,128.17h66.02v38.73h-66.02z"
+      android:strokeWidth="0.161718"
+      android:fillColor="#eae9eb"/>
+  <path
+      android:pathData="M119.91,148.87h5.19v15.4h-5.19z"
+      android:strokeWidth="0.123588"
+      android:fillColor="#008000"/>
+  <path
+      android:pathData="m122.36,132.68 l-10.23,8.87h8.52l-8.68,7.53h21.2l-9.32,-7.53h9.48z"
+      android:strokeWidth="0.123129"
+      android:fillColor="#008000"/>
+  <path
+      android:pathData="M146.53,148.8h5.19v15.4h-5.19z"
+      android:strokeWidth="0.123588"
+      android:fillColor="#008000"/>
+  <path
+      android:pathData="m148.97,132.61 l-10.23,8.87h8.52l-8.68,7.53h21.2l-9.32,-7.53h9.48z"
+      android:strokeWidth="0.123129"
+      android:fillColor="#008000"/>
+  <path
+      android:pathData="M169.41,194.14a3.32,2.98 0,1 0,6.64 0a3.32,2.98 0,1 0,-6.64 0z"
+      android:strokeWidth="0.264583"
+      android:fillColor="#ffffff"/>
+</vector>
