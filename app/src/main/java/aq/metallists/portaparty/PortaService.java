@@ -61,6 +61,7 @@ public class PortaService extends Service {
     public int onStartCommand(Intent intent, int flags, int startId) {
         try {
             Libportapat.setRootPath(getApplicationContext().getFilesDir().getAbsolutePath());
+            Libportapat.setCachePath(getApplicationContext().getCacheDir().getAbsolutePath());
             Libportapat.setRandomizePort(intent.getBooleanExtra("randomPort", false));
         } catch (Exception x) {
             x.printStackTrace();
